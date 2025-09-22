@@ -4,11 +4,11 @@
 GLOLED
 
 ## Author
-**Shaik Ubaidur Rahman**  
-Student ID: R200668
+**Gattu Thousif Ahmed**  
+Student ID: R200810
 
 ## GitHub Repository
-https://github.com/UBAID-SHAIK-2004/MINI_PROJECT/
+https://github.com/gitcatgattu/GloLed/
 ---
 
 # GLOLED – Online LED Store
